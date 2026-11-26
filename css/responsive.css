@@ -1,0 +1,26 @@
+/* Tablet */
+@media (max-width:60rem){
+  .cabecalho{padding:.7rem 1.2rem}
+  .rodape__grade{grid-template-columns:1fr 1fr}
+  .car-btn[data-car=prev]{left:.3rem}.car-btn[data-car=next]{right:.3rem}
+}
+/* Celular — menu hambúrguer */
+@media (max-width:48rem){
+  .menu-botao{display:block;margin-left:.2rem}
+  .btn--cta{margin-left:auto;padding:.55rem .95rem;font-size:.8rem}
+  .menu{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;margin:0;padding:.5rem 1.2rem 1rem;background:rgba(245,243,238,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--carvao);box-shadow:0 12px 24px rgba(0,0,0,.12);display:none}
+  .menu.aberto{display:flex}
+  .menu a{padding:.8rem 0;border-bottom:1px solid var(--areia)}
+  .menu a::after{display:none}
+  .menu-botao[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .menu-botao[aria-expanded=true] span:nth-child(2){opacity:0}
+  .menu-botao[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .hero{padding:6rem 1rem 2rem}.hero__painel{padding:1.5rem}
+  .secao{padding:4rem 1.2rem}
+  form{grid-template-columns:1fr}.campo:nth-child(n){grid-column:auto}
+  .rodape__grade{grid-template-columns:1fr}
+  .car-btn{display:none}
+  .carrossel figure{flex-basis:70%}
+}
+@media (max-width:48rem){.tabela-planos{min-width:0}.tabela-planos th,.tabela-planos td{font-size:1.05rem;padding:.7rem .25rem}.tabela-planos thead th{font-size:.95rem}.tabela-planos small{font-size:.6rem}.tabela-planos tbody th{padding-left:.6rem}.diaria{flex-direction:column;align-items:flex-start}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

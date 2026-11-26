@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academia AYU — Foz do Iguaçu</title>
+<meta name="description" content="Academia AYU, academia premium em Foz do Iguaçu: estrutura, planos, professores e agendamento de aula experimental.">
+<meta name="theme-color" content="#5f6f54">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="cabecalho">
+  <a class="marca" href="#inicio" aria-label="AYU — início">
+    <img src="assets/images/logo-ayu.png" alt="" data-opcional width="44" height="44" onerror="this.hidden=true">
+    <span>AYU</span>
+  </a>
+  <nav id="menu" class="menu" aria-label="Principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#estrutura">Estrutura</a>
+    <a href="#planos">Planos</a>
+    <a href="#professores">Professores</a>
+    <a href="#agendamento">Agendamento</a>
+  </nav>
+  <a class="btn btn--cta" href="#agendamento">Agende sua aula experimental</a>
+  <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+</header>
+
+<main id="conteudo">
+  <section class="hero ph" id="inicio" data-label="IMAGEM DO HERO — adicionar em assets/images/estrutura/hero.jpg">
+    <img src="assets/images/estrutura/hero.jpg" alt="Ambiente da Academia AYU" onerror="this.closest('.ph').classList.add('sem-imagem')">
+    <div class="hero__painel vidro">
+      <p class="sobretitulo">Academia premium · Foz do Iguaçu</p>
+      <h1>Muito mais que uma academia. Um Wellness Club.</h1>
+      <p>Personal trainer, ambiente sem aglomeração, proteína, Super Coffee e toda a experiência AYU em Foz do Iguaçu.</p>
+      <a class="btn" href="#agendamento">Agende sua aula experimental</a>
+    </div>
+  </section>
+
+  <section id="sobre" class="secao">
+    <div class="conteudo">
+      <p class="sobretitulo">Sobre a AYU</p>
+      <h2 class="reveal">Treino, bem-estar e acolhimento no mesmo lugar</h2>
+      <ul class="diferenciais">
+        <li class="reveal"><span>01</span><h3>Espaço premium</h3><p>Ambiente sofisticado e acolhedor.</p></li>
+        <li class="reveal"><span>02</span><h3>Sem aglomeração</h3><p>Espaço para treinar com tranquilidade.</p></li>
+        <li class="reveal"><span>03</span><h3>Personal Trainer</h3><p>Acompanhamento incluso.</p></li>
+        <li class="reveal"><span>04</span><h3>Equipamentos de alta qualidade</h3><p>Estrutura completa para o seu treino.</p></li>
+        <li class="reveal"><span>05</span><h3>Biblioteca</h3><p>Acervo de livros dentro da academia.</p></li>
+        <li class="reveal"><span>06</span><h3>Cadeiras de massagem</h3><p>Descanso depois do treino.</p></li>
+        <li class="reveal"><span>07</span><h3>Proteína e Super Coffee</h3><p>Inclusos, voltados ao ganho de massa muscular.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="estrutura" class="secao secao--escura">
+    <div class="conteudo">
+      <p class="sobretitulo">Estrutura</p>
+      <h2 class="reveal">Conheça os ambientes</h2>
+      <div class="carrossel">
+        <button class="car-btn" type="button" data-car="prev" aria-label="Fotos anteriores">‹</button>
+        <div class="carrossel__pista" tabindex="0" aria-label="Galeria de ambientes">
+          <figure><button type="button" class="abrir" aria-label="Ampliar: Musculação"><span class="ph" data-label="FOTO: musculacao.jpg"><img src="assets/images/estrutura/musculacao.jpg" alt="Área de musculação" onerror="this.closest('.ph').classList.add('sem-imagem')"></span></button><figcaption>Musculação</figcaption></figure>
+          <figure><button type="button" class="abrir" aria-label="Ampliar: Cardio"><span class="ph" data-label="FOTO: cardio.jpg"><img src="assets/images/estrutura/cardio.jpg" alt="Área de cardio" onerror="this.closest('.ph').classList.add('sem-imagem')"></span></button><figcaption>Cardio</figcaption></figure>
+          <figure><button type="button" class="abrir" aria-label="Ampliar: Biblioteca"><span class="ph" data-label="FOTO: biblioteca.jpg"><img src="assets/images/estrutura/biblioteca.jpg" alt="Biblioteca da academia" onerror="this.closest('.ph').classList.add('sem-imagem')"></span></button><figcaption>Biblioteca</figcaption></figure>
+          <figure><button type="button" class="abrir" aria-label="Ampliar: Descanso e massagem"><span class="ph" data-label="FOTO: descanso.jpg"><img src="assets/images/estrutura/descanso.jpg" alt="Área de descanso com cadeiras de massagem" onerror="this.closest('.ph').classList.add('sem-imagem')"></span></button><figcaption>Descanso e massagem</figcaption></figure>
+          <figure><button type="button" class="abrir" aria-label="Ampliar: Alimentação"><span class="ph" data-label="FOTO: alimentacao.jpg"><img src="assets/images/estrutura/alimentacao.jpg" alt="Área de alimentação e bebidas" onerror="this.closest('.ph').classList.add('sem-imagem')"></span></button><figcaption>Alimentação</figcaption></figure>
+          <figure><button type="button" class="abrir" aria-label="Ampliar: Vestiários"><span class="ph" data-label="FOTO: vestiarios.jpg"><img src="assets/images/estrutura/vestiarios.jpg" alt="Vestiários" onerror="this.closest('.ph').classList.add('sem-imagem')"></span></button><figcaption>Vestiários</figcaption></figure>
+        </div>
+        <button class="car-btn" type="button" data-car="next" aria-label="Próximas fotos">›</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="planos" class="secao">
+    <div class="conteudo">
+      <p class="sobretitulo">Planos</p>
+      <h2 class="reveal">Treino em dupla</h2>
+      <p class="nota reveal">Atenção que faz a diferença. Um professor atende no máximo 2 alunos por horário, em um ambiente tranquilo, sem disputa de aparelhos.</p>
+
+      <ul class="inclusos reveal" aria-label="O que está incluso no seu plano">
+        <li>Acompanhamento de personal</li>
+        <li>Máximo 2 alunos por horário</li>
+        <li>Treino individualizado</li>
+        <li>Whey incluso</li>
+        <li>Café e cappuccino</li>
+        <li>Super Coffee pré-treino</li>
+        <li>Água mineral</li>
+        <li>1 livro por mês</li>
+        <li>Sábado cortesia</li>
+      </ul>
+
+      <h3 class="tabela-titulo reveal">Escolha a frequência que combina com você</h3>
+      <div class="tabela-rolagem reveal" role="region" aria-label="Tabela de planos" tabindex="0">
+        <table class="tabela-planos">
+          <caption>Valores por mês, conforme a frequência semanal e o prazo do plano</caption>
+          <thead>
+            <tr>
+              <th scope="col">Frequência<small>por semana</small></th>
+              <th scope="col">Mensal<small>sem desconto</small></th>
+              <th scope="col">Semestral<small>20% de desconto</small></th>
+              <th scope="col">Anual<small>33% de desconto</small></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">2x<small>por semana</small></th><td>R$&nbsp;1.200</td><td>R$&nbsp;960<small>Economize R$&nbsp;240</small></td><td>R$&nbsp;800<small>Economize R$&nbsp;400</small></td></tr>
+            <tr><th scope="row">3x<small>por semana</small></th><td>R$&nbsp;1.800</td><td>R$&nbsp;1.440<small>Economize R$&nbsp;360</small></td><td>R$&nbsp;1.200<small>Economize R$&nbsp;600</small></td></tr>
+            <tr><th scope="row">4x<small>por semana</small></th><td>R$&nbsp;2.400</td><td>R$&nbsp;1.920<small>Economize R$&nbsp;480</small></td><td>R$&nbsp;1.600<small>Economize R$&nbsp;800</small></td></tr>
+            <tr><th scope="row">5x<small>por semana</small></th><td>R$&nbsp;3.000</td><td>R$&nbsp;2.400<small>Economize R$&nbsp;600</small></td><td>R$&nbsp;2.000<small>Economize R$&nbsp;1.000</small></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="diaria reveal">
+        <div><h3>Diária</h3><p>Conheça a AYU por um dia.</p></div>
+        <p class="preco">R$&nbsp;120</p>
+        <a class="btn" href="#agendamento">Agendar</a>
+      </div>
+
+      <p class="lema reveal">Aqui você não é mais um. Você é único.</p>
+    </div>
+  </section>
+
+  <section id="professores" class="secao secao--clara">
+    <div class="conteudo">
+      <p class="sobretitulo">Professores</p>
+      <h2 class="reveal">Quem acompanha o seu treino</h2>
+      <div class="professores">
+        <article class="professor reveal"><span class="ph" data-label="FOTO — Carlos"><img src="assets/images/professores/carlos.png" alt="Carlos, Personal" onerror="this.closest('.ph').classList.add('sem-imagem')"></span><h3>Carlos</h3><p>Personal</p></article>
+        <article class="professor reveal"><span class="ph" data-label="FOTO — Lucas"><img src="assets/images/professores/lucas.png" alt="Lucas, Personal" onerror="this.closest('.ph').classList.add('sem-imagem')"></span><h3>Lucas</h3><p>Personal</p></article>
+        <article class="professor reveal"><span class="ph" data-label="FOTO — Juliane"><img src="assets/images/professores/juliane.jpg" alt="Juliane, Personal" onerror="this.closest('.ph').classList.add('sem-imagem')"></span><h3>Juliane</h3><p>Personal</p></article>
+        <article class="professor reveal"><span class="ph" data-label="FOTO — André"><img src="assets/images/professores/andre.jpg" alt="André, Personal e dono" onerror="this.closest('.ph').classList.add('sem-imagem')"></span><h3>André</h3><p>Personal e dono</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="agendamento" class="secao">
+    <div class="conteudo conteudo--estreito">
+      <p class="sobretitulo">Agendamento</p>
+      <h2 class="reveal">Agende sua aula experimental</h2>
+      <p class="nota">Preencha os dados e abriremos o WhatsApp da AYU com a mensagem pronta. A equipe confirma a disponibilidade por lá — o horário só vale após essa confirmação.</p>
+      <form id="formAgendamento" novalidate>
+        <div class="campo"><label for="nome">Nome completo</label><input id="nome" name="nome" autocomplete="name" required><small class="erro" aria-live="polite"></small></div>
+        <div class="campo"><label for="telefone">Telefone / WhatsApp</label><input id="telefone" name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(45) 99999-9999" required><small class="erro" aria-live="polite"></small></div>
+        <div class="campo"><label for="email">E-mail <em>(opcional)</em></label><input id="email" name="email" type="email" autocomplete="email"><small class="erro" aria-live="polite"></small></div>
+        <div class="campo"><label for="data">Data desejada</label><input id="data" name="data" type="date" required><small class="dica">Com pelo menos 2 dias de antecedência.</small><small class="erro" aria-live="polite"></small></div>
+        <div class="campo"><label for="hora">Horário de preferência</label><input id="hora" name="hora" type="time" required><small class="erro" aria-live="polite"></small></div>
+        <button class="btn btn--cheio" type="submit">Agendar aula experimental</button>
+        <p id="statusForm" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape" id="contato">
+  <div class="conteudo rodape__grade">
+    <div>
+      <h3>AYU</h3>
+      <p>Rua Mato Grosso, 1014<br>Foz do Iguaçu — PR</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=Rua+Mato+Grosso+1014+Foz+do+Igua%C3%A7u+PR" target="_blank" rel="noopener">Ver no Google Maps</a></p>
+    </div>
+    <div>
+      <h3>Contato</h3>
+      <p><a href="https://wa.me/5545991431014" target="_blank" rel="noopener">(45) 99143-1014</a> · WhatsApp</p>
+      <p>Segunda a sexta: 5h às 21h<br>Sábado: 8h ao meio-dia<br>Domingo: fechado</p>
+      <p><a href="https://www.instagram.com/ayu.foz/" target="_blank" rel="noopener">Instagram @ayu.foz</a></p>
+    </div>
+    <div>
+      <h3>Links rápidos</h3>
+      <nav class="rapidos" aria-label="Links rápidos"><a href="#sobre">Sobre</a><a href="#estrutura">Estrutura</a><a href="#planos">Planos</a><a href="#professores">Professores</a><a href="#agendamento">Agendamento</a></nav>
+    </div>
+  </div>
+  <p class="creditos conteudo">Projeto PVI — Faculdade Uniguaçu. Equipe: Gabriel Barbosa Feijó, Fernando Vinícius Faccin Bonete, Gustavo Aparecido da Rocha e Enzo Gabriel Aguero Stanguerlin. Orientador: Bruno Luiz Schuster Rech. Mentor: Jean Lucas Gomes Pereira.</p>
+</footer>
+
+<dialog id="lightbox" aria-label="Imagem ampliada">
+  <button class="lb-fechar" type="button" aria-label="Fechar">×</button>
+  <button class="lb-nav lb-nav--ant" type="button" aria-label="Anterior">‹</button>
+  <div class="lb-corpo"><img alt=""><p class="lb-faltando">Foto ainda não adicionada</p></div>
+  <button class="lb-nav lb-nav--prox" type="button" aria-label="Próxima">›</button>
+  <p class="lb-legenda vidro"></p>
+</dialog>
+
+<script src="js/midia.js"></script>
+<script src="js/main.js"></script>
+<script src="js/carrossel.js"></script>
+<script src="js/agendamento.js"></script>
+</body>
+</html>
