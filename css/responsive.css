@@ -23,4 +23,5 @@
   .carrossel figure{flex-basis:70%}
 }
 @media (max-width:48rem){.tabela-planos{min-width:0}.tabela-planos th,.tabela-planos td{font-size:1.05rem;padding:.7rem .25rem}.tabela-planos thead th{font-size:.95rem}.tabela-planos small{font-size:.6rem}.tabela-planos tbody th{padding-left:.6rem}.diaria{flex-direction:column;align-items:flex-start}}
+@media (max-width:48rem){.album__abas{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-1.2rem;padding-inline:1.2rem}.album__abas::-webkit-scrollbar{display:none}.aba{flex:0 0 auto}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

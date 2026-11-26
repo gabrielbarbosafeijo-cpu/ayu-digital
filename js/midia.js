@@ -45,22 +45,17 @@ window.AYU.midiaPronta = (async function () {
     }
   }
 
-  // Galeria (só substitui se houver itens válidos)
-  const pista = document.querySelector('.carrossel__pista');
-  const fotos = (Array.isArray(dados.estrutura) ? dados.estrutura : []).filter((f) => f && nomeSeguro(f.arquivo));
-  if (pista && fotos.length) {
-    pista.replaceChildren();
-    fotos.forEach((f) => {
-      const legenda = texto(f.legenda) || 'Ambiente AYU';
-      const fig = el('figure');
-      const btn = el('button', 'abrir', { type: 'button', 'aria-label': 'Ampliar: ' + legenda });
-      const ph = el('span', 'ph', { 'data-label': 'FOTO: ' + f.arquivo });
-      const img = el('img', '', { src: url('estrutura', f.arquivo), alt: texto(f.alt) || legenda, loading: 'lazy' });
-      ph.appendChild(img); btn.appendChild(ph);
-      const cap = el('figcaption'); cap.textContent = legenda;
-      fig.append(btn, cap); pista.appendChild(fig);
-    });
-  }
+  // Álbuns da galeria (um por área). Aceita "albuns" e, por compatibilidade, a lista antiga "estrutura".
+  const albuns = [];
+  const grupos = Array.isArray(dados.albuns) ? dados.albuns
+    : (Array.isArray(dados.estrutura) && dados.estrutura.length ? [{ id: 'ambientes', titulo: 'Ambientes', fotos: dados.estrutura }] : []);
+  grupos.forEach((a) => {
+    if (!a || !/^[\w-]{1,40}$/.test(a.id || '') || !texto(a.titulo)) return;
+    const fotos = (Array.isArray(a.fotos) ? a.fotos : []).filter((f) => f && nomeSeguro(f.arquivo))
+      .map((f) => ({ src: url('estrutura', f.arquivo), alt: texto(f.alt) || texto(a.titulo) + ' da Academia AYU' }));
+    if (fotos.length) albuns.push({ id: a.id, titulo: texto(a.titulo), fotos });
+  });
+  window.AYU.albuns = albuns; // quem desenha a galeria é o js/galeria.js
 
   // Professores
   const box = document.querySelector('.professores');

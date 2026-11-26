@@ -64,17 +64,21 @@
     <div class="conteudo">
       <p class="sobretitulo">Estrutura</p>
       <h2 class="reveal">Conheça os ambientes</h2>
-      <div class="carrossel">
-        <button class="car-btn" type="button" data-car="prev" aria-label="Fotos anteriores">‹</button>
-        <div class="carrossel__pista" tabindex="0" aria-label="Galeria de ambientes">
-          <figure><button type="button" class="abrir" aria-label="Ampliar: Musculação"><span class="ph" data-label="FOTO: musculacao.jpg"><img src="assets/images/estrutura/musculacao.jpg" alt="Área de musculação" onerror="this.closest('.ph').classList.add('sem-imagem')"></span></button><figcaption>Musculação</figcaption></figure>
-          <figure><button type="button" class="abrir" aria-label="Ampliar: Cardio"><span class="ph" data-label="FOTO: cardio.jpg"><img src="assets/images/estrutura/cardio.jpg" alt="Área de cardio" onerror="this.closest('.ph').classList.add('sem-imagem')"></span></button><figcaption>Cardio</figcaption></figure>
-          <figure><button type="button" class="abrir" aria-label="Ampliar: Biblioteca"><span class="ph" data-label="FOTO: biblioteca.jpg"><img src="assets/images/estrutura/biblioteca.jpg" alt="Biblioteca da academia" onerror="this.closest('.ph').classList.add('sem-imagem')"></span></button><figcaption>Biblioteca</figcaption></figure>
-          <figure><button type="button" class="abrir" aria-label="Ampliar: Descanso e massagem"><span class="ph" data-label="FOTO: descanso.jpg"><img src="assets/images/estrutura/descanso.jpg" alt="Área de descanso com cadeiras de massagem" onerror="this.closest('.ph').classList.add('sem-imagem')"></span></button><figcaption>Descanso e massagem</figcaption></figure>
-          <figure><button type="button" class="abrir" aria-label="Ampliar: Alimentação"><span class="ph" data-label="FOTO: alimentacao.jpg"><img src="assets/images/estrutura/alimentacao.jpg" alt="Área de alimentação e bebidas" onerror="this.closest('.ph').classList.add('sem-imagem')"></span></button><figcaption>Alimentação</figcaption></figure>
-          <figure><button type="button" class="abrir" aria-label="Ampliar: Vestiários"><span class="ph" data-label="FOTO: vestiarios.jpg"><img src="assets/images/estrutura/vestiarios.jpg" alt="Vestiários" onerror="this.closest('.ph').classList.add('sem-imagem')"></span></button><figcaption>Vestiários</figcaption></figure>
+      <div class="album" id="album">
+        <div class="album__abas" role="group" aria-label="Escolha o ambiente"></div>
+        <p class="album__info" aria-live="polite"></p>
+        <div class="carrossel">
+          <button class="car-btn" type="button" data-car="prev" aria-label="Fotos anteriores">‹</button>
+          <div class="carrossel__pista" tabindex="0" aria-label="Fotos do ambiente selecionado">
+            <figure class="esqueleto" aria-hidden="true"><span class="ph"></span></figure>
+            <figure class="esqueleto" aria-hidden="true"><span class="ph"></span></figure>
+            <figure class="esqueleto" aria-hidden="true"><span class="ph"></span></figure>
+          </div>
+          <button class="car-btn" type="button" data-car="next" aria-label="Próximas fotos">›</button>
         </div>
-        <button class="car-btn" type="button" data-car="next" aria-label="Próximas fotos">›</button>
+        <div class="album__progresso" aria-hidden="true"><span></span></div>
+        <p class="album__aviso" hidden>Não foi possível carregar as fotos agora. Veja os ambientes no nosso <a href="https://www.instagram.com/ayu.foz/" target="_blank" rel="noopener">Instagram</a>.</p>
+        <noscript><p class="album__aviso">Ative o JavaScript para ver a galeria ou visite nosso <a href="https://www.instagram.com/ayu.foz/" target="_blank" rel="noopener">Instagram</a>.</p></noscript>
       </div>
     </div>
   </section>
@@ -190,7 +194,7 @@
 
 <script src="js/midia.js"></script>
 <script src="js/main.js"></script>
-<script src="js/carrossel.js"></script>
+<script src="js/galeria.js"></script>
 <script src="js/agendamento.js"></script>
 </body>
 </html>

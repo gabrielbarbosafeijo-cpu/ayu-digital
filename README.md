@@ -4,7 +4,7 @@ Front-end institucional e de agendamento (HTML5, CSS3 e JavaScript puro). Abra `
 
 ## Fotos: repositório `ayu-midia`
 
-`js/midia.js` lê `fotos.json` do repositório `ayu-midia` (GitHub Pages) e monta Hero, galeria, professores e logo. Para trocar fotos não é preciso mexer neste código. A URL base fica na constante `MIDIA_BASE`. Se o repositório estiver fora do ar, o site mostra blocos de placeholder.
+`js/midia.js` lê `fotos.json` do repositório `ayu-midia` (GitHub Pages) e monta logo, Hero, a galeria por áreas (abas + carrossel + lightbox) e professores. Para trocar fotos não é preciso mexer neste código. A URL base fica na constante `MIDIA_BASE`. Se o repositório estiver fora do ar, a galeria mostra um aviso com o link do Instagram.
 
 ## Dados já preenchidos
 

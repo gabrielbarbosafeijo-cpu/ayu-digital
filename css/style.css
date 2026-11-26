@@ -161,3 +161,24 @@ input:focus{outline:0;border-color:var(--salvia-esc);box-shadow:0 0 0 4px rgba(1
 
 /* Logo circular do topo um pouco maior para as letras ficarem legíveis */
 .marca img{width:54px;height:54px}
+
+/* Galeria por áreas (abas + carrossel) */
+.carrossel__pista{position:relative}
+.album__abas{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem}
+.aba{font:inherit;font-size:.9rem;cursor:pointer;padding:.5rem 1rem;border-radius:999px;color:var(--branco);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background .25s,color .25s,transform .25s var(--suave)}
+.aba small{margin-left:.4rem;font-size:.72rem;opacity:.7}
+.aba:hover{background:rgba(255,255,255,.2)}
+.aba[aria-pressed=true]{background:var(--branco);color:var(--oliva);border-color:var(--branco);font-weight:700}
+.album__info{margin:1.2rem 0 .2rem;font-size:.9rem;color:#d3dcc9}
+.area-selo{position:absolute;left:.7rem;bottom:.7rem;padding:.25rem .75rem;border-radius:999px;font-size:.75rem;font-weight:600;letter-spacing:.02em;color:var(--branco);background:rgba(20,26,18,.5);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25)}
+.album__progresso{height:3px;margin-top:1.2rem;border-radius:3px;background:rgba(255,255,255,.18);overflow:hidden}
+.album__progresso span{display:block;width:30%;height:100%;border-radius:3px;background:var(--branco)}
+.album__aviso{margin:1.6rem 0 0;padding:1rem 1.2rem;border-radius:12px;background:rgba(255,255,255,.1)}
+.album__aviso a{color:var(--branco)}
+.car-btn:disabled{opacity:.3;cursor:default}
+.esqueleto{margin:0;flex:0 0 min(62%,17rem);scroll-snap-align:start}
+.esqueleto .ph{aspect-ratio:3/4;border-radius:var(--raio);animation:pulsar 1.4s ease-in-out infinite}
+@keyframes pulsar{50%{opacity:.55}}
+@media (prefers-reduced-motion:reduce){.esqueleto .ph{animation:none}}
+
+.carrossel.sem-rolagem .car-btn{display:none}
