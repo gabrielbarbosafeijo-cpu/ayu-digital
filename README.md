@@ -8,7 +8,7 @@ Front-end institucional e de agendamento (HTML5, CSS3 e JavaScript puro). Abra `
 
 ## Dados já preenchidos
 
-- WhatsApp (45) 99143-1014 · seg–sex 5h–21h, sáb 8h–12h, domingo fechado · Instagram @ayu.foz · endereço Rua Mato Grosso, 1014.
+- WhatsApp (45) 99143-1014 · seg–sex 5h–21h, sáb 8h–12h, domingo fechado · Instagram e TikTok @ayu.foz · endereço Rua Mato Grosso, 1014.
 - **Planos "Treino em dupla"** (tabela do panfleto oficial): 2x a 5x por semana × Mensal, Semestral (20% off) e Anual (33% off). Valores por mês.
 - **Diária: R$ 120.**
 - Equipe: Carlos, Lucas, Juliane e André.
@@ -18,7 +18,6 @@ Front-end institucional e de agendamento (HTML5, CSS3 e JavaScript puro). Abra `
 
 | Onde | O que |
 |---|---|
-| Logo | arquivo oficial em PNG transparente, para `geral/logo-ayu.png` no `ayu-midia` e linha `logo` do `fotos.json` (sem ele aparece o texto "AYU") |
 | Planos | se o cliente quiser destacar um plano: classe `plano--destaque` e `<span class="selo">` |
 | Professores | fotos melhores (a do Lucas tem 150 px) |
 

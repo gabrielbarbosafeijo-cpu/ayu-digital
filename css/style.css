@@ -158,3 +158,6 @@ input:focus{outline:0;border-color:var(--salvia-esc);box-shadow:0 0 0 4px rgba(1
 .diaria h3{margin:0}.diaria p{margin:0}
 .diaria .preco{font-size:2.2rem}
 .lema{margin:2.2rem 0 0;text-align:center;font-family:var(--serif);font-size:1.5rem;color:var(--salvia-esc)}
+
+/* Logo circular do topo um pouco maior para as letras ficarem legíveis */
+.marca img{width:54px;height:54px}
